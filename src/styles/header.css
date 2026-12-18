@@ -1,0 +1,22 @@
+.site-header {
+  position: fixed; inset: 0 0 auto; z-index: 1000;
+  height: var(--header-height);
+  transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+.site-header--dark { background: var(--color-black); color: var(--color-white); }
+.site-header--light { background: var(--color-white); color: var(--color-black); }
+.site-header__inner { width: 100%; max-width: calc(var(--content-max-width) + 2 * var(--page-gutter)); padding-inline: var(--page-gutter); margin-inline: auto; height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.site-header__logo { white-space: nowrap; font-size: 0.9375rem; font-weight: 700; letter-spacing: -0.045em; }
+.site-header__nav { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 36px); }
+.site-header__nav a { position: relative; padding: 10px 0; font-size: 0.75rem; letter-spacing: 0.075em; white-space: nowrap; }
+.site-header__nav a.is-active { color: var(--color-cherry); }
+.site-header__nav a::after { content: ''; position: absolute; bottom: 4px; left: 0; right: 0; height: 1px; background: currentColor; transform: scaleX(0); transition: transform var(--transition-fast); transform-origin: left; }
+.site-header__nav a:hover::after, .site-header__nav a:focus-visible::after { transform: scaleX(1); }
+.site-header__toggle { display: none; }
+@media (max-width: 767px) {
+  .site-header__toggle { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; background: none; color: inherit; border: 0; width: 44px; height: 44px; cursor: pointer; }
+  .site-header__toggle span { width: 22px; height: 2px; background: currentColor; }
+  .site-header__nav { display: none; position: absolute; top: var(--header-height); left: 0; right: 0; background: inherit; color: inherit; padding: 12px var(--page-gutter) 24px; border-top: 1px solid currentColor; flex-direction: column; align-items: stretch; gap: 2px; box-shadow: 0 12px 20px #00000015; }
+  .site-header__nav--open { display: flex; }
+  .site-header__nav a { font-size: 0.875rem; padding: 12px 0; }
+}

@@ -1,0 +1,19 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css");
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y proximity;
+  scroll-padding-top: var(--header-height);
+}
+body { margin: 0; min-width: 320px; font-family: var(--font-sans); font-size: var(--font-size-body); line-height: var(--line-height-body); background: var(--color-white); color: var(--color-black); }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--color-cherry); outline-offset: 5px; }
+img { max-width: 100%; display: block; }
+h1, h2, h3, p { margin-top: 0; }
+::selection { color: white; background: var(--color-cherry); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

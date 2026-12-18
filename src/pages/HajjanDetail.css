@@ -1,0 +1,1505 @@
+
+/* ========================================
+   HAJJAN DETAIL
+======================================== */
+
+.hajjan-detail {
+  min-height: 100vh;
+  background: #fff;
+  color: #111;
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.hajjan-detail *,
+.hajjan-detail *::before,
+.hajjan-detail *::after {
+  box-sizing: border-box;
+}
+
+.hajjan-detail__inner {
+  width: min(1200px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 48px 0 120px;
+}
+
+
+/* ========================================
+   BACK TO PROJECT
+======================================== */
+
+
+
+.hajjan-detail__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 44px;
+  padding: 0;
+  border: 0;
+
+  background: transparent;
+  color: #777;
+
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+
+.hajjan-detail__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #777;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.hajjan-detail__back .hajjan-back-arrow {
+  display: block;
+  flex: 0 0 8px;
+  width: 8px;
+  height: 8px;
+  border-left: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+
+.hajjan-detail__back:hover,
+.hajjan-detail__back:focus-visible {
+  color: #f72560;
+}
+
+
+/* ========================================
+   PROJECT HEADER
+======================================== */
+
+.hajjan-detail__header h1 {
+  margin: 0 0 12px;
+
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+.hajjan-detail__subtitle {
+  margin: 0;
+  color: #777;
+  font-size: 15px;
+}
+
+
+/* ========================================
+   PROJECT OVERVIEW
+======================================== */
+
+.hajjan-overview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 64px;
+
+  margin-top: 56px;
+  padding: 32px 0 30px;
+
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+.hajjan-overview__text {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+}
+
+.hajjan-overview__description {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 0px;
+}
+
+.hajjan-overview__text p {
+  max-width: 510px;
+  margin: 0;
+
+  color: #444;
+   font-size: 16px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+
+.hajjan-overview__text > h2,
+.hajjan-overview__roles h2 {
+  margin: 0 0 24px;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.hajjan-overview__facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: 32px 24px;
+
+  margin: 0;
+}
+
+.hajjan-overview__facts div {
+  min-width: 0;
+}
+
+.hajjan-overview__facts dt {
+  margin-bottom: 12px;
+
+  color: #f72560;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.hajjan-overview__facts dd {
+  margin: 0;
+  color: #222;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   WEBSITE & GITHUB LINKS
+======================================== */
+
+
+.hajjan-project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+
+
+.hajjan-project-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 0;
+  min-height: 46px;
+  padding: 0 22px;
+
+  border: 1px solid #111;
+  background: #fff;
+  color: #111;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  text-decoration: none;
+
+  transition:
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+
+.hajjan-project-link:not(.is-disabled):hover {
+  color: #f72560;
+  border-color: #f72560;
+}
+
+.hajjan-project-link.is-disabled {
+  color: #aaa;
+  border-color: #ddd;
+  cursor: not-allowed;
+}
+
+
+/* ========================================
+   COMMON SECTION
+======================================== */
+
+.hajjan-section {
+  margin-top: clamp(72px, 7vw, 104px);
+}
+
+.hajjan-section__title {
+  margin: 0;
+  padding-bottom: 22px;
+  scroll-margin-top: 80px;
+  border-bottom: 1px solid #ddd;
+  color: #f72560;
+
+  font-size: clamp(28px, 3.3vw, 42px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.hajjan-section__lead {
+  margin: 28px 0 32px;
+
+  color: #444;
+  font-size: 15px;
+  line-height: 1.8;
+  word-break: keep-all;
+}
+
+
+/* ========================================
+   COMMON IMAGE
+======================================== */
+
+.hajjan-image {
+  position: relative;
+  display: block;
+
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+
+  overflow: hidden;
+  border: 0;
+  background: transparent;
+
+  text-align: left;
+  cursor: zoom-in;
+}
+
+.hajjan-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  transition: opacity 0.22s ease;
+}
+
+.hajjan-image:hover img {
+  opacity: 0.88;
+}
+
+.hajjan-image__hint {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+
+  padding: 7px 10px;
+
+  background: rgba(255, 255, 255, 0.92);
+  color: #333;
+  font-size: 10px;
+
+  opacity: 0;
+  transform: translateY(4px);
+  pointer-events: none;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.hajjan-image:hover .hajjan-image__hint,
+.hajjan-image:focus-visible .hajjan-image__hint {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ========================================
+   BRAND CONCEPT
+======================================== */
+
+.hajjan-brand {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 420px;
+  align-items: start;
+  gap: 48px;
+
+  padding-top: 28px;
+}
+.hajjan-brand__text h3 {
+  margin: 0 0 26px;
+
+  font-size: clamp(26px, 3vw, 38px);
+  letter-spacing: -0.035em;
+  line-height: 1.35;
+}
+
+.hajjan-brand__text p {
+  margin: 0 0 16px;
+
+  color: #444;
+  font-size: 16px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+.hajjan-brand__text .hajjan-brand__statement {
+  margin: 28px 0;
+
+  color: #111;
+  font-size: clamp(19px, 2vw, 25px);
+  font-weight: 750;
+  line-height: 1.55;
+}
+
+.hajjan-brand__text .hajjan-brand__note {
+  padding-top: 16px;
+  border-top: 1px solid #e5e5e5;
+  margin-top: 36px;
+  color: #666;
+  font-size: 13px;
+}
+
+.hajjan-brand__visual {
+  width: 100%;
+  max-width: 420px;
+  justify-self: end;
+}
+
+.hajjan-brand__visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* 브랜드 이미지 등록 전 임시 영역 */
+
+.hajjan-brand__placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  aspect-ratio: 4 / 5;
+  padding: 30px;
+
+  border: 1px solid #ece8e1;
+  background: #f8f6f2;
+  text-align: center;
+}
+
+.hajjan-brand__placeholder span {
+  color: #777;
+  font-size: 13px;
+}
+
+.hajjan-brand__placeholder strong {
+  color: #282828;
+  font-size: clamp(20px, 2.4vw, 30px);
+  line-height: 1.4;
+}
+
+.hajjan-brand__placeholder small {
+  margin-top: 22px;
+
+  color: #999;
+  font-size: 10px;
+  letter-spacing: 0.09em;
+}
+
+
+/* ========================================
+   FEATURED GOODS - 3 PRODUCTS
+======================================== */
+
+.hajjan-featured-list {
+  margin-top: 0;
+}
+
+.hajjan-featured {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(32px, 5vw, 80px);
+
+  padding: 52px 0;
+}
+
+/* 두 번째 제품은 이미지 오른쪽 */
+
+.hajjan-featured--reverse .hajjan-featured__media {
+  order: 2;
+}
+
+/* 대표 이미지 비율 통일 */
+
+.hajjan-featured__media .hajjan-image {
+  width: min(100%, 460px);
+  margin: 0 auto;
+  aspect-ratio: auto;
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+}
+
+/* 대표 굿즈 이미지 원본 비율 유지 */
+.hajjan-featured__media .hajjan-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+
+  object-fit: contain;
+  object-position: center;
+}
+
+/* 제품 설명 */
+
+.hajjan-feature__eyebrow {
+  display: block;
+  margin: 0 0 16px;
+
+  color: #f72560;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.hajjan-featured__copy h3 {
+  margin: 0 0 20px;
+
+  font-size: clamp(24px, 2.6vw, 32px);
+  line-height: 1.3;
+  letter-spacing: -0.04em;
+}
+
+.hajjan-featured__copy p {
+  margin: 0 0 15px;
+
+  color: #444;
+  font-size: 16px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+.hajjan-featured__copy .hajjan-featured__hook {
+  margin-bottom: 24px;
+
+  color: #111;
+  font-size: clamp(20px, 2vw, 25px);
+  font-weight: 750;
+  line-height: 1.45;
+}
+
+/* 상세페이지 전체 보기 버튼 */
+
+.hajjan-detail-action {
+  margin-top: 18px;
+  padding: 11px 18px;
+
+  border: 1px solid #111;
+  background: #fff;
+  color: #111;
+
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.hajjan-detail-action:hover {
+  color: #f72560;
+  border-color: #f72560;
+}
+
+
+/* ========================================
+   ALL GOODS - 5 PRODUCTS
+======================================== */
+
+.hajjan-all-goods {
+  padding-top: 48px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.hajjan-all-goods__heading h3 {
+  margin: 0 0 10px;
+  font-size: 25px;
+}
+
+.hajjan-all-goods__heading p {
+  margin: 0 0 32px;
+
+  color: #666;
+  font-size: 14px;
+}
+
+/* 굿즈 3개 + 2개 중앙 정렬 */
+
+.hajjan-goods-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 32px 16px;
+}
+
+.hajjan-product {
+  min-width: 0;
+  grid-column: span 2;
+}
+
+.hajjan-product:nth-child(1) {
+  grid-column: 1 / span 2;
+}
+
+.hajjan-product:nth-child(2) {
+  grid-column: 3 / span 2;
+}
+
+.hajjan-product__image {
+  aspect-ratio: 4 / 3;
+  background: #f7f5f1;
+  cursor: pointer;
+}
+
+.hajjan-product__image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center 65%;
+}
+
+.hajjan-product__category {
+  display: block;
+  margin-top: 16px;
+
+  color: #777;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.035em;
+}
+
+.hajjan-product h3 {
+  margin: 6px 0 0;
+
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  word-break: keep-all;
+}
+/* ========================================
+   COMMUNITY DEVELOPMENT
+======================================== */
+
+.hajjan-community {
+  padding-top: 48px;
+}
+
+.hajjan-community__intro {
+  max-width: 680px;
+}
+
+.hajjan-community__intro h3 {
+  margin: 0 0 24px;
+
+  font-size: clamp(22px, 2.5vw, 32px);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.04em;
+  word-break: keep-all;
+}
+
+.hajjan-community__intro p {
+  margin: 0 0 16px;
+
+  color: #444;
+  font-size: 14px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+/* 커뮤니티 3개 화면 */
+
+.hajjan-community__screens {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px 24px;
+
+  margin-top: 36px;
+}
+
+.hajjan-community__card {
+  min-width: 0;
+}
+
+/* 세 번째 글쓰기 카드 중앙 배치 */
+
+.hajjan-community__screens--three .hajjan-community__card:last-child {
+  grid-column: 1 / -1;
+  width: calc(50% - 12px);
+  justify-self: center;
+}
+
+/* PC + MOBILE 이미지 */
+
+/* 모바일 커뮤니티 이미지 배치 */
+
+.hajjan-community__device-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 2.7fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 8px;
+}
+
+.hajjan-community__device-pair .hajjan-image:first-child {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+}
+
+.hajjan-community__device-pair .hajjan-image:last-child {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+}
+.hajjan-community__device-pair .hajjan-image {
+  min-width: 0;
+  overflow: hidden;
+
+  border: 1px solid #e5e5e5;
+  background: #fff;
+}
+
+.hajjan-community__device-pair .hajjan-image:first-child {
+  aspect-ratio: 16 / 10;
+}
+
+.hajjan-community__device-pair .hajjan-image:last-child {
+  aspect-ratio: 9 / 16;
+}
+
+.hajjan-community__device-pair .hajjan-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* 화면별 설명 */
+
+.hajjan-community__card h3 {
+  margin: 18px 0 12px;
+
+  color: #111;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.hajjan-community__card p {
+  margin: 0;
+
+  color: #555;
+  font-size: 14px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+
+.hajjan-community__live-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-height: 42px;
+  margin-top: 18px;
+  padding: 10px 18px;
+
+  border: 1px solid #111;
+  background: #fff;
+  color: #111;
+
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.hajjan-community__live-link:hover {
+  color: #f72560;
+  border-color: #f72560;
+}
+
+
+.hajjan-community__live-link:hover {
+  color: #f72560;
+  border-color: #f72560;
+}
+
+/* ========================================
+   FIGMA SCREEN WORK
+======================================== */
+
+.hajjan-figma__label {
+  margin: 36px 0 20px;
+
+  color: #555;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.hajjan-figma__label--mobile {
+  margin-top: 48px;
+}
+
+.hajjan-figma-screen {
+  min-width: 0;
+  margin: 0;
+}
+
+/* PC 화면 4개 */
+
+
+/* FIGMA PC 시안 4개 - 기본 레이아웃 */
+.hajjan-figma-desktop-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 18px;
+}
+.hajjan-figma-desktop-grid .hajjan-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid #e9e9e9;
+  background: #f7f7f7;
+}
+.hajjan-figma-desktop-grid .hajjan-image img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* 모바일 화면 2개 */
+
+.hajjan-figma-mobile-grid {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+.hajjan-figma-mobile-grid .hajjan-figma-screen {
+  width: min(100%, 190px);
+}
+
+.hajjan-figma-mobile-grid .hajjan-image {
+  aspect-ratio: 9 / 16;
+  border: 1px solid #e9e9e9;
+  background: #f7f7f7;
+}
+
+/* Figma 이미지 공통 */
+
+.hajjan-figma-screen .hajjan-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center top;
+}
+
+.hajjan-figma-screen figcaption {
+  margin-top: 12px;
+
+  color: #777;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.hajjan-detail__footer {
+  margin-top: 80px;
+  padding-top: 24px;
+
+  border-top: 1px solid #ddd;
+}
+
+.hajjan-detail__back--bottom {
+  margin-bottom: 0;
+
+  font-size: 15px;
+  font-weight: 700;
+  gap: 10px;
+}
+
+.hajjan-detail__back--bottom span {
+  font-size: 22px;
+}
+
+
+/* ========================================
+   BACK TO TOP
+======================================== */
+
+.hajjan-top {
+  position: fixed;
+  right: clamp(24px, 6vw, 100px);
+  bottom: 48px;
+  z-index: 200;
+
+  width: 52px;
+  height: 52px;
+  padding: 0;
+
+  border: 1px solid #111;
+  border-radius: 50%;
+  background: #fff;
+  color: #111;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  pointer-events: none;
+
+  transition:
+    opacity 0.2s ease,
+    visibility 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.hajjan-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.hajjan-top:hover,
+.hajjan-top:focus-visible {
+  border-color: #f72560;
+  color: #f72560;
+}
+
+
+/* ========================================
+   IMAGE LIGHTBOX
+======================================== */
+
+.hajjan-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 28px;
+  background: rgba(0, 0, 0, 0.88);
+}
+
+.hajjan-lightbox__content {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+}
+
+.hajjan-lightbox__content img {
+  display: block;
+
+  max-width: min(94vw, 1500px);
+  max-height: 90vh;
+  width: auto;
+  height: auto;
+
+  object-fit: contain;
+}
+
+.hajjan-lightbox__close {
+  position: fixed;
+  right: max(24px, 3vw);
+  top: 18px;
+  z-index: 1001;
+
+  border: 0;
+  background: transparent;
+  color: #fff;
+
+  font-size: 40px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+
+/* 모바일 Figma 시안 전용 확대창 */
+
+.hajjan-lightbox--figma-mobile {
+  display: block;
+  overflow-y: auto;
+  padding: 48px 20px 32px;
+}
+
+.hajjan-lightbox--figma-mobile .hajjan-lightbox__content {
+  display: block;
+  width: min(600px, 100%);
+  height: auto;
+  margin: 0 auto;
+}
+
+.hajjan-lightbox--figma-mobile .hajjan-lightbox__content img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  height: auto;
+  object-fit: contain;
+}
+
+/* COMMUNITY 전체 페이지 캡처 확대 */
+
+.hajjan-lightbox--community-full {
+  display: block;
+  overflow-y: auto;
+  padding: 56px 24px 32px;
+}
+
+.hajjan-lightbox--community-full .hajjan-lightbox__content {
+  display: block;
+  width: min(1100px, 100%);
+  height: auto;
+  margin: 0 auto;
+}
+
+.hajjan-lightbox--community-full .hajjan-lightbox__content img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  height: auto;
+  object-fit: contain;
+}
+
+/* 모바일 화면 캡처는 원본 비율에 맞춰 표시 */
+
+.hajjan-lightbox--community-mobile .hajjan-lightbox__content {
+  width: min(430px, 100%);
+}
+
+/* ========================================
+   FULL DETAIL PAGE MODAL
+======================================== */
+
+.hajjan-detail-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 22px;
+  background: rgba(0, 0, 0, 0.86);
+}
+
+.hajjan-detail-modal__panel {
+  display: flex;
+  flex-direction: column;
+
+  width: min(960px, 100%);
+  max-height: 94vh;
+  min-height: 0;
+
+  overflow: hidden;
+  background: #fff;
+}
+
+/* 팝업 상단 */
+
+.hajjan-detail-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  gap: 20px;
+
+  padding: 18px 24px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.hajjan-detail-modal__header span {
+  color: #f72560;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.hajjan-detail-modal__header h2 {
+  margin: 7px 0 0;
+  font-size: 22px;
+}
+
+.hajjan-detail-modal__close {
+  border: 0;
+  background: transparent;
+  color: #222;
+
+  font-size: 34px;
+  cursor: pointer;
+}
+
+/* 상세페이지 내부 스크롤 */
+
+.hajjan-detail-modal__body {
+  min-height: 0;
+  padding: 24px;
+
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  text-align: center;
+}
+
+.hajjan-detail-modal__body img {
+  display: block;
+
+  width: min(100%, 780px);
+  height: auto;
+  margin: 0 auto;
+
+  object-fit: contain;
+}
+
+.hajjan-detail-modal__notice {
+  margin: 0 auto 20px;
+
+  color: #777;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+.hajjan-detail :focus-visible {
+  outline: 2px solid #f72560;
+  outline-offset: 3px;
+}
+
+
+/* COMMUNITY DEVELOPMENT 마지막 행 */
+.hajjan-community__screens--three {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* POST WRITING 왼쪽 정렬 */
+.hajjan-community__screens--three
+  > .hajjan-community__card:nth-child(3) {
+  grid-column: 1;
+  grid-row: 2;
+  width: 100%;
+  max-width: none;
+  justify-self: stretch;
+}
+
+/* HAJJAN HEADER - TEXT + CHARACTERS */
+
+.hajjan-header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  min-height: 190px;
+  padding-bottom: 32px;
+}
+
+.hajjan-header-top__text {
+  flex: 0 0 44%;
+  min-width: 0;
+}
+
+.hajjan-header-top__visual {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hajjan-header-top__visual img {
+  display: block;
+  width: 100%;
+  max-width: 435px;
+  height: auto;
+  object-fit: contain;
+}
+
+
+.hajjan-overview__facts dt button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: none;
+  background: transparent;
+
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.hajjan-overview__facts dt button span {
+  font-size: 15px;
+  transition: transform 0.2s ease;
+}
+
+.hajjan-overview__facts dt button:hover span {
+  transform: translate(3px, 3px);
+}
+
+.hajjan-overview__facts dt button:focus-visible {
+  outline: 2px solid #f72560;
+  outline-offset: 4px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hajjan-header-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .hajjan-header-top__text,
+  .hajjan-header-top__visual {
+    width: 100%;
+    flex: none;
+  }
+
+  .hajjan-header-top__visual img {
+    height: auto;
+    max-height: 160px;
+  }
+}
+
+/* 모바일에서는 세로 배치 */
+@media (max-width: 768px) {
+  .hajjan-community__screens--three {
+    grid-template-columns: 1fr;
+  }
+
+  .hajjan-community__screens--three
+    > .hajjan-community__card:nth-child(3) {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .hajjan-community__code-link {
+    grid-column: 1;
+    grid-row: auto;
+    justify-self: start;
+  }
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+  .hajjan-overview {
+    gap: 32px;
+  }
+
+  .hajjan-figma-desktop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+/* ========================================
+   MOBILE - 767px 이하
+======================================== */
+
+@media (max-width: 767px) {
+
+  /* 기본 영역 */
+
+  .hajjan-detail__inner {
+    width: calc(100% - 32px);
+    padding: 28px 0 80px;
+  }
+
+  .hajjan-detail__back {
+    margin-bottom: 32px;
+  }
+
+  .hajjan-detail__header h1 {
+    font-size: clamp(34px, 9vw, 44px);
+  }
+
+  .hajjan-detail__subtitle {
+    font-size: 12px;
+  }
+
+
+  /* 프로젝트 개요 */
+
+  .hajjan-overview {
+    grid-template-columns: 1fr;
+    gap: 28px;
+
+    margin-top: 28px;
+    padding-top: 28px;
+  }
+
+  .hajjan-overview__text p {
+    font-size: 14px;
+  }
+
+  .hajjan-overview__facts {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .hajjan-overview__facts dt {
+    font-size: 12px;
+  }
+
+  .hajjan-overview__facts dd {
+    font-size: 13px;
+  }
+
+  .hajjan-project-link {
+    flex: 1 1 135px;
+    min-width: 0;
+  }
+
+
+  /* 공통 섹션 */
+
+  .hajjan-section {
+    margin-top: 64px;
+  }
+
+  .hajjan-section__title {
+    padding-bottom: 18px;
+    font-size: 28px;
+  }
+
+
+  /* 브랜드 콘셉트 */
+
+  .hajjan-brand {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding-top: 32px;
+  }
+
+  .hajjan-brand__visual {
+    max-width: 340px;
+    justify-self: center;
+  }
+
+
+  /* 대표 굿즈 */
+
+  .hajjan-featured {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 36px 0;
+  }
+
+  .hajjan-featured--reverse .hajjan-featured__media {
+    order: 0;
+  }
+
+
+  /* 전체 굿즈 5종 */
+
+  .hajjan-goods-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 12px;
+  }
+
+  .hajjan-product,
+  .hajjan-product:nth-child(1),
+  .hajjan-product:nth-child(2) {
+    grid-column: auto;
+  }
+
+  .hajjan-product__image {
+    aspect-ratio: 4 / 5;
+  }
+
+  .hajjan-product h3 {
+    font-size: 13px;
+  }
+
+  .hajjan-product__category {
+    margin-top: 10px;
+    font-size: 9px;
+  }
+
+
+  /* 커뮤니티 */
+
+  .hajjan-community {
+    padding-top: 32px;
+  }
+
+  .hajjan-community__intro h3 {
+    font-size: 24px;
+  }
+
+  .hajjan-community__screens {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .hajjan-community__screens--three
+  .hajjan-community__card:last-child {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  .hajjan-community__device-pair {
+    gap: 8px;
+  }
+
+
+  /* Figma */
+
+.hajjan-figma-desktop-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 12px;
+}
+
+  .hajjan-figma-mobile-grid {
+    gap: 16px;
+  }
+
+  .hajjan-figma-mobile-grid .hajjan-figma-screen {
+    width: min(45%, 190px);
+  }
+
+  .hajjan-figma__label--mobile {
+    margin-top: 36px;
+  }
+
+
+  /* 하단 버튼 */
+
+  .hajjan-detail__footer {
+    margin-top: 56px;
+  }
+
+  .hajjan-detail__back--bottom {
+    font-size: 15px;
+  }
+
+  .hajjan-top {
+    right: 24px;
+    bottom: 24px;
+    width: 44px;
+    height: 44px;
+  }
+
+
+  /* 이미지 확대 */
+
+  .hajjan-lightbox {
+    padding: 16px;
+  }
+
+  .hajjan-lightbox__content img {
+    max-width: 95vw;
+    max-height: 85vh;
+  }
+
+
+  /* 상세페이지 팝업 */
+
+  .hajjan-detail-modal {
+    padding: 0;
+  }
+
+  .hajjan-detail-modal__panel {
+    width: 100%;
+    height: 100dvh;
+    max-height: 100dvh;
+  }
+
+  .hajjan-detail-modal__header {
+    padding: 14px 16px;
+  }
+
+  .hajjan-detail-modal__header h2 {
+    font-size: 18px;
+  }
+
+  .hajjan-detail-modal__body {
+    padding: 16px 10px;
+  }
+}
+
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .hajjan-image img,
+  .hajjan-image__hint,
+  .hajjan-detail__back,
+  .hajjan-project-link,
+  .hajjan-detail-action,
+  .hajjan-product__detail-link,
+  .hajjan-top {
+    transition: none;
+  }
+}

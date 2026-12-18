@@ -1,0 +1,33 @@
+:root {
+  /* 기획서 v1.1 컬러 제안값 */
+  --color-black: #111113;
+  --color-white: #fafaf8;
+  --color-cherry: #f32962;
+  --color-muted: #77777d;
+  --color-line: #e2e2e3;
+
+  /* 폰트명은 미확정: 시스템 폰트 기반으로 시작, 추후 교체 */
+  --font-sans: Arial, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-size-body: clamp(0.9375rem, 0.9rem + 0.15vw, 1.125rem);
+  --font-size-small: 0.8125rem;
+  --font-size-heading: clamp(2.75rem, 6.2vw, 5.25rem);
+  --font-size-hero: clamp(3.2rem, 9.5vw, 8.25rem);
+  --line-height-body: 1.65;
+  --line-height-heading: 1.03;
+
+  --header-height: 72px;
+  --content-max-width: 1440px;
+  --page-gutter: clamp(24px, 5vw, 80px);
+  --section-space-y: clamp(40px, 6vh, 96px);
+  --transition-fast: 180ms ease;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-height: 64px;
+    --page-gutter: 24px;
+    --section-space-y: 40px;
+    --font-size-heading: clamp(2.5rem, 12vw, 4rem);
+    --font-size-hero: clamp(3rem, 12vw, 5rem);
+  }
+}
